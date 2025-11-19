@@ -130,13 +130,11 @@
 # else:
 #     print("invalid input..")    
 
-sal = int(input("enter your salary "))
-if(sal>=30000 and sal<=50000):
-    print(sal*0.7,sal)
-elif(sal>=50000):
-    print(sal*0.10)
-else:
-    print(sal*0.5)
+# sal = int(input("enter your salary "))
+# if(sal>=30000 and sal<=50000):
+#     print(sal*0.7,sal)
+# elif(sal>=50000):
+#     print(sal*0.10)
+# else:
+#     print(sal*0.5)
         
-        
-    
